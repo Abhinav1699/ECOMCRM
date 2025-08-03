@@ -1,0 +1,125 @@
+body {
+    background: #fafafa;
+    font-family: 'Segoe UI', 'Roboto', 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .app-container {
+    max-width: 700px;
+    margin: 40px auto;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+    padding: 40px 32px 32px 32px;
+  }
+  
+  h1 {
+    text-align: center;
+    font-family: 'Dancing Script', cursive, sans-serif;
+    font-size: 2.5rem;
+    margin-bottom: 8px;
+    font-weight: 600;
+    letter-spacing: 1px;
+  }
+  
+  .invoice-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+  }
+  
+  .invoice-form input[type="text"],
+  .invoice-form input[type="number"],
+  .invoice-form input[type="date"] {
+    padding: 8px 10px;
+    margin-left: 8px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 1rem;
+    margin-bottom: 12px;
+    width: 220px;
+  }
+  
+  .event-block {
+    background: #f5f5f5;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 16px;
+    border: 1px solid #e0e0e0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: flex-start;
+    position: relative;
+  }
+  
+  .event-fields {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    flex: 1;
+  }
+  
+  .event-block label {
+    display: inline-block;
+    margin-right: 16px;
+    margin-bottom: 0;
+  }
+  
+  .remove-btn {
+    background: #ffdddd;
+    color: #b71c1c;
+    border: none;
+    border-radius: 4px;
+    padding: 4px 10px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    height: 32px;
+    align-self: flex-start;
+    margin-left: 8px;
+    margin-top: 4px;
+    position: static; /* Remove absolute positioning */
+  }
+  
+  .add-btn, .submit-btn {
+    background: #6a5acd;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 8px 18px;
+    font-size: 1rem;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  
+  .add-btn:hover, .submit-btn:hover {
+    background: #483d8b;
+  }
+  
+  .result-block {
+    background: #e8f5e9;
+    border: 1px solid #b2dfdb;
+    border-radius: 8px;
+    padding: 18px;
+    margin-top: 24px;
+    text-align: center;
+  }
+  
+  @media (max-width: 600px) {
+    .app-container {
+      padding: 12px;
+    }
+    .invoice-form input[type="text"],
+    .invoice-form input[type="number"],
+    .invoice-form input[type="date"] {
+      width: 100%;
+      margin-bottom: 10px;
+    }
+    .event-block, .event-fields {
+      flex-direction: column;
+      gap: 6px;
+    }
+  }
